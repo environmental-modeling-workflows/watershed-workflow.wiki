@@ -5,6 +5,7 @@ This is for both users and developers...
 ## FAQ
 
 Q: When I run jupyter lab in the docker container, my tokens aren't recognized and I get prompted for a password or token.
+
 A: For some reason, it seems that having jupyter lab servers open on the local system before starting the docker container can break the token processing.  Try closing any jupyter lab/notebook servers on the local system before starting the docker container's jupyter lab.
 
 ## Developer Notes
