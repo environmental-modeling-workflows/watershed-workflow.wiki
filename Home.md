@@ -20,12 +20,12 @@ First, ensure environments are up to date:
 3. Run tests to make sure new environments don't break the build.
 4. Push to master / do pull request on master.
 5. Kick the documentation
-6. Manually launch actions to build the CI-Env and User-Env docker containers, tagged as latest.
+6. Manually launch actions to build the CI-Env and User-Env docker containers, tagged as master.
+
 
 Cut the branch:
 1. Create a new branch, vMAJOR.MINOR
-2. Update .github/workflows/*.yml files to point to vMAJOR.MINOR instead of latest.
-3. Commit and push the new branch.
-4. Manually launch actions to build the CI-Env and User-Env docker containers, tagged as vMAJOR.MINOR
-5. Create new release and add tag watershed-workflow-MAJOR.MINOR.0 as release version.
+2. Commit and push the new branch.
+3. Manually launch actions to build the CI-Env and User-Env docker containers, tagged as vMAJOR.MINOR, on the new branch.
+4. Create new release and add tag watershed-workflow-MAJOR.MINOR.0 as release version.
 
