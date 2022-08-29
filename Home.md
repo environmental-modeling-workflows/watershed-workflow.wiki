@@ -17,7 +17,13 @@ Note that tasks with the same number can be done simultaneously.
 First, ensure environments are up to date:
 1. Rebuild documentation `cd docs; make html`
 2. Run scripts to get the environments: `environments/create_linux_envs.sh` and `environments/create_osx_envs.sh`
-3. Run tests to make sure new environments don't break the build.
+3. Run tests to make sure new environments don't break the build.  
+   ```
+   conda activate watershed_workflow_DEV-DATE
+   pip install -r requirements.txt
+   pytest watershed_workflow
+   ```
+    
 4. Push to master / do pull request on master.
 5. Check docs are properly [updated on github](https://ecoon.github.io/watershed-workflow/build/html/index.html)
 6. Manually launch actions to build the CI-Env and User-Env docker containers, tagged as master.
