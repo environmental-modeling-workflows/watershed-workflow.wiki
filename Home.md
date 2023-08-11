@@ -25,7 +25,7 @@ First, ensure environments are up to date:
    ```
     
 4. Push to master / do pull request on master.
-5. Check docs are properly [updated on github](https://ecoon.github.io/watershed-workflow/build/html/index.html)
+5. Check docs are properly [updated on github](https://environmental-modeling-workflows.github.io/watershed-workflow/build/html/index.html)
 6. Manually launch actions to build the CI-Env and User-Env docker containers, tagged as master.
 
 
