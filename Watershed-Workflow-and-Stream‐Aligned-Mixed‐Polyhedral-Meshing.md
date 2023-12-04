@@ -1,7 +1,7 @@
-# Learning Objectives
+# 1. Learning Objectives
 
-# Pre-requisites
+# 2. Pre-requisites
 
-# Materials and Resources
-## Readings
-## Course files and containers
+# 3. Materials and Resources
+## 3.1. Readings
+## 3.2. Course files and containers
