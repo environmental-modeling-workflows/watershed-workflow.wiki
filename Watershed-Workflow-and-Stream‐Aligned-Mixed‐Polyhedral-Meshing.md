@@ -8,6 +8,9 @@ At the end of the workshop, participants will be able to:
 * Manipulate WW objects to identify, debug, and resolve data inconsistencies and errors
 
 # 2. Pre-requisites
+* Basic proficiency with basic Python and Jupyter notebooks
+* Familiarity with the `shapely` package will be particularly beneficial
+
 
 # 3. Materials and Resources
 ## 3.1. Readings
