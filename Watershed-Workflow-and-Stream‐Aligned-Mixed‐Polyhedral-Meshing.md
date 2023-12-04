@@ -29,7 +29,7 @@ To maximize the learning experience from the workshop, participants are encourag
 * `shapely` User Manual: https://shapely.readthedocs.io/en/stable/manual.html 
 
 ## 3.2. Course files and containers
-To save time during the workshop, participants are expected to have the following material downloaded and setup on their computers:
+To save time during the workshop, participants are expected to have the following material downloaded and set up on their computers:
 * Docker container: _link and instructions coming soon_
 * Demonstration files: _link coming soon_
 
@@ -41,7 +41,7 @@ _Get an overview of WW, its significance in watershed modeling and analysis, and
 
 * **Exploring Key Conceptual Objects:**  
 
-_Dive into WW components like RiverTree and SplitHucs critical to mixed-polyhedral meshing, understanding their roles in meshing._
+_Dive into WW components like `RiverTree` and `SplitHucs` critical to mixed-polyhedral meshing, understanding their roles in meshing._
 
 * **Hands-On Session: Generating Stream-Aligned Mixed-Polyhedral Mesh:**
 
@@ -49,7 +49,7 @@ _Apply your learning to generate a mixed-polyhedral mesh using the Coweeta water
 
 * **Defining Regions and Labeled Sets:**  
 
-_Learn how to manage surface and subsurface quantities effectively by defining regions and labeled sets in WW, a key skill for nuanced watershed modeling._
+_Learn how to effectively manage surface and subsurface quantities by defining regions and labeled sets in WW, a key skill for nuanced watershed modeling._
 
 * **Debugging and Manipulating Key Objects:** 
 
