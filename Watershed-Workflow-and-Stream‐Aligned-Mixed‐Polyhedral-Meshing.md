@@ -1,7 +1,7 @@
 Workshop as a part of IDEAS-Watersheds Phase 2 All Hands 2023 
 
 Facilitators: Saubhagya Rathore and Ethan Coon  
-Date: December 9-10, 2023   
+Date: December 10, 2023   
 Location: Stanford University 
 
 # 1. Learning Objectives
