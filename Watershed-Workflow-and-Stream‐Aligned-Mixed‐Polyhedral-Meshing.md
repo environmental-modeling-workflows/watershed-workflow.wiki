@@ -35,7 +35,7 @@ To save time during the workshop, participants are expected to have the followin
 
 * Exploring Key Conceptual Objects:  
 
-        Dive into WW components like RiverTree and SplitHucs critical to mixed-polyhedral meshing, understanding their roles meshing
+      Dive into WW components like RiverTree and SplitHucs critical to mixed-polyhedral meshing, understanding their roles meshing
 
 * Hands-On Session: Generating Stream-Aligned Mixed-Polyhedral Mesh:  
 
