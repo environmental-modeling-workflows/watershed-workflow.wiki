@@ -7,7 +7,7 @@ At the end of the workshop, participants will be able to:
 * Generate stream-aligned mixed-polyhedral mesh
 * Manipulate WW objects to identify, debug, and resolve data inconsistencies and errors
 
-# 2. Pre-requisites
+# 2. Prerequisites
 
 To maximize the learning experience from the workshop, participants are encouraged to have:
 * Essential Python skills and experience with Jupyter Notebook 
