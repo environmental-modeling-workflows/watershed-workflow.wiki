@@ -27,7 +27,7 @@ To save time during the workshop, participants are expected to have the followin
 * Docker container: _link and instructions coming soon_
 * Demonstration files: _link coming soon_
 
-# 4. Outline of the course
+# 4. Workshop Outline
 
 * **Introduction to Watershed Workflow:**  
 
