@@ -12,6 +12,7 @@ At the end of the workshop, participants will be able to:
 To maximize the learning experience from the workshop, participants are encouraged to have:
 * Essential Python skills and experience with Jupyter Notebook 
 * Knowledge of the `shapely` package, particularly for debugging
+* basic knowledge of watershed hydrology
 
 
 # 3. Materials and Resources
