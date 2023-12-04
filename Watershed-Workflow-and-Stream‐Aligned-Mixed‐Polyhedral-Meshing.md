@@ -37,14 +37,14 @@ _Get an overview of WW, its significance in watershed modeling and analysis, and
 
 _Dive into WW components like RiverTree and SplitHucs critical to mixed-polyhedral meshing, understanding their roles in meshing._
 
-* **Hands-On Session: Generating Stream-Aligned Mixed-Polyhedral Mesh:  **
+* **Hands-On Session: Generating Stream-Aligned Mixed-Polyhedral Mesh:**
 
 _Apply your learning to generate a mixed-polyhedral mesh using the Coweeta watershed as a case study._
 
-* **Defining Regions and Labeled Sets: **  
+* **Defining Regions and Labeled Sets:**  
 
 _Learn how to manage surface and subsurface quantities effectively by defining regions and labeled sets in WW, a key skill for nuanced watershed modeling._
 
-* **Debugging and Manipulating Key Objects: ** 
+* **Debugging and Manipulating Key Objects:** 
 
 _Learn troubleshooting (debugging) and manipulating WW's key conceptual objects, enhancing your proficiency in handling complex watershed data._
