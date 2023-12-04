@@ -1,3 +1,5 @@
+Workshop as a part of IDEAS-Watersheds All-Hands Meeting 
+
 # 1. Learning Objectives
 
 At the end of the workshop, participants will be able to:
