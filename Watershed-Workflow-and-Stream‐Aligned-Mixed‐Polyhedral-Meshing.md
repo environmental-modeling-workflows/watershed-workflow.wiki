@@ -31,20 +31,20 @@ To save time during the workshop, participants are expected to have the followin
 
 * Introduction to Watershed Workflow:  
 
-Get an overview of WW, its significance in watershed modeling and analysis, and an understanding of its interface and basic functionalities.
+    Get an overview of WW, its significance in watershed modeling and analysis, and an understanding of its interface and basic functionalities.
 
 * Exploring Key Conceptual Objects:  
 
-Dive into WW components like RiverTree and SplitHucs critical to mixed-polyhedral meshing, understanding their roles meshing
+    Dive into WW components like RiverTree and SplitHucs critical to mixed-polyhedral meshing, understanding their roles meshing
 
 * Hands-On Session: Generating Stream-Aligned Mixed-Polyhedral Mesh:  
 
-Apply your learning to generate a mixed-polyhedral mesh using the Coweeta watershed as a case study.
+    Apply your learning to generate a mixed-polyhedral mesh using the Coweeta watershed as a case study.
 
 * Defining Regions and Labeled Sets:   
 
-Learn how to manage surface and subsurface quantities effectively by defining regions and labeled sets in WW, a key skill for nuanced watershed modeling.
+    Learn how to manage surface and subsurface quantities effectively by defining regions and labeled sets in WW, a key skill for nuanced watershed modeling.
 
 * Debugging and Manipulating Key Objects:  
 
-Learn troubleshooting (debugging) and manipulating WW's key conceptual objects, enhancing your proficiency in handling complex watershed data.
+    Learn troubleshooting (debugging) and manipulating WW's key conceptual objects, enhancing your proficiency in handling complex watershed data.
