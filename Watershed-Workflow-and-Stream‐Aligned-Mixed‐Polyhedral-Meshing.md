@@ -50,3 +50,5 @@ _Learn how to manage surface and subsurface quantities effectively by defining r
 * **Debugging and Manipulating Key Objects:** 
 
 _Learn troubleshooting (debugging) and manipulating WW's key conceptual objects, enhancing your proficiency in handling complex watershed data._
+
+* **Discussion and Feedbacks** 
