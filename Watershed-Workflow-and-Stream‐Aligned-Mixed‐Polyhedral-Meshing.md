@@ -23,3 +23,14 @@ To maximize the learning experience from the workshop, participants are encourag
 * `shapely` User Manual: https://shapely.readthedocs.io/en/stable/manual.html 
 
 ## 3.2. Course files and containers
+To save time during the workshop, participants are expected to have the following material downloaded and setup on their computers:
+* Docker container: _link and instructions coming soon_
+* Demonstration files: _link coming soon_
+
+# 4. Outline of the course
+
+- Introduction to Watershed Workflow 
+- Key conceptual objects (e.g., `RiverTree`, `SplitHucs`)
+- Generate stream-aligned mixed-polyhedral mesh using Coweeta watershed example
+- Regions and labeled sets for surface and subsurface quantities
+- Debugging, manipulating key conceptual objects 
