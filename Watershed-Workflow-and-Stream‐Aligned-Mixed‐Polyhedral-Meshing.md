@@ -19,8 +19,7 @@ To maximize the learning experience from the workshop, participants are encourag
 
 ## 3.1. Readings
 * WW release paper: Coon, E.T., Shuai, P., 2022. Watershed Workflow: A toolset for parameterizing data-intensive, integrated hydrologic models. Environmental Modeling & Software: 105502. https://doi.org/10.1016/j.envsoft.2022.105502 
-* Watershed Workflow Documentation: https://environmental-
-482 modeling-workflows.github.io/watershed-workflow/build/html/index.html
+* Watershed Workflow Documentation: https://environmental-modeling-workflows.github.io/watershed-workflow/build/html/index.html
 * `shapely` User Manual: https://shapely.readthedocs.io/en/stable/manual.html 
 
 ## 3.2. Course files and containers
