@@ -51,7 +51,7 @@ _Apply your learning to generate a mixed-polyhedral mesh using the Coweeta water
 
 _Learn how to effectively manage surface and subsurface quantities by defining regions and labeled sets in WW, a key skill for nuanced watershed modeling._
 
-* **Debugging and Manipulating Key Objects:** 
+* **Troubleshooting and Manipulating Key Objects:** 
 
 _Learn troubleshooting (debugging) and manipulating WW's key conceptual objects, enhancing your proficiency in handling complex watershed data._
 
