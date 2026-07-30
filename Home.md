@@ -16,7 +16,4 @@ This is for both users and developers...
 Hopefully this does the trick!
 
 
-# Release Process
-
-See Release-Process
 
