@@ -18,5 +18,5 @@ Hopefully this does the trick!
 
 # Release Process
 
-See ReleaseProcess
+See Release-Process
 
